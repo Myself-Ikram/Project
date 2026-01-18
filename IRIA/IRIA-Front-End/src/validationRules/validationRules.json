@@ -1,0 +1,153 @@
+{
+    "forms": {
+        "loginForm": {
+            "email": [
+                {
+                    "required": true,
+                    "message": "Please input your email!/Phone Number"
+                },
+                {
+                    "type": "email",
+                    "message": "Please enter a valid email!"
+                }
+            ],
+            "password": [
+                {
+                    "required": true,
+                    "message": "Please input your password!"
+                }
+            ]
+        },
+        "registrationForm": {
+            "firstName": [
+                {
+                    "required": true,
+                    "message": "Please input your first name!"
+                }
+            ],
+            "middleName": [
+                {
+                    "required": false
+                }
+            ],
+            "lastName": [
+                {
+                    "required": true,
+                    "message": "Please input your last name!"
+                }
+            ],
+            "gender": [
+                {
+                    "required": true,
+                    "message": "Please select your gender!"
+                }
+            ],
+            "designation": [
+                {
+                    "required": true,
+                    "message": "Please input your designation!"
+                }
+            ],
+            "institute": [
+                {
+                    "required": true,
+                    "message": "Please input your institute/hospital/organization!"
+                }
+            ],
+            "communicationAddress": [
+                {
+                    "required": true,
+                    "message": "Please input your communication address!"
+                }
+            ],
+            "country": [
+                {
+                    "required": true,
+                    "message": "Please select your country!"
+                }
+            ],
+            "state": [
+                {
+                    "required": true,
+                    "message": "Please select your state!"
+                }
+            ],
+            "city": [
+                {
+                    "required": true,
+                    "message": "Please input your city!"
+                }
+            ],
+            "pinCode": [
+                {
+                    "required": true,
+                    "message": "Please input your pin code!"
+                }
+            ],
+            "mealPreference": [
+                {
+                    "required": true,
+                    "message": "Please select your meal preference!"
+                }
+            ],
+            "passportNo": [
+                {
+                    "required": false
+                }
+            ],
+            "mobileNo": [
+                { 
+                    "required": true, 
+                    "message": "Please enter your mobile number!" 
+                  },
+                  {
+                    "message": "Please enter a valid mobile number!" 
+                  }
+            ],
+            "emailId": [
+                {
+                    "required": true,
+                    "message": "Please input your email!"
+                },
+                {
+                    "type": "email",
+                    "message": "Please enter a valid email!"
+                }
+            ],
+            "registrationNo": [
+                {
+                    "required": false
+                }
+            ],
+            "category": [
+                {
+                    "required": true,
+                    "message": "Please select your category!"
+                }
+            ],
+            "uploadProfile": [
+                {
+                    "required": false
+                }
+            ],
+            "salutation": [
+                {
+                    "required": true,
+                    "message": "Please select your salutation!"
+                }
+            ],
+            "category": [
+                {
+                    "required": true,
+                    "message": "Please select your category!"
+                }
+            ]
+        },
+        "Presentation":{
+            "name": [{ "required": true, "message": "Please enter a name!" }],
+            "description": [{ "required": true, "message": "Please enter a description!" }],
+            "submissionType": [{ "required": true, "message": "Please select a submission type!" }],
+            "file": [{ "required": true, "message": "Please upload a file!" }]
+        }
+    }
+}

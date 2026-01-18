@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Confirmation</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 20mm;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            line-height: 1.5;
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .header img {
+            max-width: 150px;
+            height: auto;
+        }
+
+        .date {
+            text-align: right;
+            font-size: 16px;
+        }
+
+        .content {
+            margin-top: 10px;
+            font-size: 14px;
+            line-height: 1.6;
+            text-align: justify;
+        }
+
+        .signature {
+            margin-top: 30px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .signature div {
+            text-align: center;
+            width: 45%;
+        }
+
+        .signature p {
+            margin: 5px 0;
+        }
+
+        .signature img {
+            width: 100px; /* Set a fixed width */
+            height: 100px; /* Set a fixed height to make them square */
+            object-fit: cover; /* Ensures the aspect ratio is maintained while covering the space */
+        }
+        .signature-line {
+            border: none;
+            border-top: 1px solid #000; /* You can adjust the color and thickness */
+            width: 60%; /* Control the width of the line */
+            margin: 5px auto; /* Center the line and add some spacing above and below */
+        }
+        .footer {
+            margin-top: 30px;
+            font-size: 14px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <img src="https://api.iria2026.com/public/iria2026.png" alt="IRIA 2026 Logo">
+    </div>
+
+    <div class="date">Hyderabad: {{date}}</div>
+
+    <div class="content">
+        <p>{{salutation}} {{firstName}} {{lastName}}<br>{{institute}}</p>
+        <p><strong>Confirmation of Registration:</strong></p>
+        <p>This is to confirm that {{salutation}} {{firstName}} {{lastName}} is registered for the 78th Annual Conference of Indian Radiological and Imaging Association - IRIA 2026, to be held from <strong>January 29 - February 1, 2026</strong> in Hyderabad, India.</p>
+        <p><strong>Registration No:</strong>{{userId}}</p>
+        <p>Sincerely,</p>
+    </div>
+
+    <div class="signature">
+        <div>
+            <img src="https://api.iria2026.com/public/PrabhakarSign.png" alt="IRIA 2026 Logo">
+            <hr class="signature-line">
+            <p>Dr. K Prabhakar Reddy</p>
+            <p>Organizing Chairman</p>
+        </div>
+        <div>
+            <img src="https://api.iria2026.com/public/KrishnaMohanSign.png" alt="IRIA 2026 Logo">
+            <hr class="signature-line">
+            <p>Dr. P Krishna Mohan</p>
+            <p>Organizing Secretary</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p><strong>Address:</strong><br>
+        GENERAL SECRETARY, IRIA HOUSE,<br>
+        101, First Floor, 8-2-675/1, IRIA Conference Secretariat, Hasna 13th Avenue,<br>
+        Plot No. 16, Road No. 13, Banjara Hills, Hyderabad - 500034.</p>
+        <p><strong>Website:</strong> <a href="https://iria2026.com" target="_blank">iria2026.com</a></p>
+    </div>
+</body>
+</html>

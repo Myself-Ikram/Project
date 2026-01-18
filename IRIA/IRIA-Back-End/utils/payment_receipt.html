@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Receipt</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            line-height: 1.4;
+            background: #fff;
+            text-align: center;
+        }
+
+        .invoice {
+            width: 100%;
+            max-width: 600px; /* Keeps it compact */
+            margin: 20px auto;
+            padding: 15px;
+            /* border: 1px solid #000; */
+            border-radius: 5px;
+            background: #fff;
+            text-align: left;
+        }
+
+        .header {
+            text-align: center;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .header img {
+            max-width: 150px;
+            height: auto;
+        }
+
+        .amount-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        .amount-table th, .amount-table td {
+            border: 1px solid #000;
+            padding: 6px;
+            text-align: left;
+        }
+
+        .total {
+            font-weight: bold;
+            text-align: right;
+        }
+
+        .note {
+            font-size: 12px;
+            padding: 8px;
+            font-style: italic;
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 12px;
+            margin-top: 15px;
+        }
+
+        .highlight {
+            background-color: #d5bad8;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="invoice">
+        <div class="header">
+            <img src="https://api.iria2026.com/public/iria2026.png" alt="IRIA 2026 Logo">
+        </div>
+
+        <div class="header" style="color: #800080;">PAYMENT RECEIPT</div>
+
+        <table class="amount-table">
+            <tr class="highlight">
+                <td>Receipt No: {{receiptNo}}</td>
+                <td>Date: {{date}}</td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <div>Received With Thanks to {{salutation}} {{firstName}} {{lastName}} for IRIA 2026 Registration</div>
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Particulars</strong></td>
+                <th style="text-align: right;">Amount ({{currency}})</th>
+            </tr>
+            <tr>
+                <td>IRIA Members</td>
+                <td style="text-align: right;">{{amount}}</td>
+            </tr>
+            <tr>
+                <td>GST 18%</td>
+                <td style="text-align: right;">{{gst}}</td>
+            </tr>
+            <tr>
+                <td>Payment Gateway Charges (2.5%)</td>
+                <td style="text-align: right;">{{gatewayCharges}}</td>
+            </tr>
+            <tr>
+                <td><strong>Mode of payment:</strong> Online</td>
+                <td style="text-align: right;" class="total">Total: {{totalAmount}} {{currency}}</td>
+            </tr>
+        </table>
+
+        <div class="note">*Note: GST Included in total amount</div>
+        <div class="note">Organizing Team, IRIA 2026</div>
+    </div>
+</body>
+</html>

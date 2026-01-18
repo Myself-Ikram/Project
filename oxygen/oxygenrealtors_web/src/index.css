@@ -1,0 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+@import "tailwindcss";
+@plugin "daisyui";
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: white; /* fallback in case @apply fails */
+  color: black;
+}
+

@@ -1,0 +1,56 @@
+name: Deploy to VPS on Hostinger
+
+on:
+  push:
+    branches:
+      - main  # Trigger deployment when pushing to the 'main' branch
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3 
+
+      - name: Set up SSH
+        uses: webfactory/ssh-agent@v0.5.3
+        with:
+          ssh-private-key: ${{ secrets.SSH_PRIVATE_KEY }} 
+
+      - name: Verify SSH key is loaded (optional)
+        run: |
+          ssh-add -l  # Verify SSH key is loaded
+
+      - name: Deploy to Hostinger VPS
+        run: |
+          ssh -o StrictHostKeyChecking=no root@145.223.22.111 << 'EOF'
+          
+          echo "Navigating to /var/www/ohrange/"
+          cd /var/www/ohrange/
+
+          echo "Pulling the latest code for main project"
+          git pull origin main
+          echo "Pulling latest code for backend folder"
+             
+          # Deploy backend folder
+          cd ohrange-backend
+          echo "Installing backend dependencies and restarting PM2"
+          npm install
+          pm2 restart ohrange_server.js
+          cd ..
+
+          # Deploy ohrange admin folder
+          cd ohrange-admin
+          npm install
+          npm run build
+          cd ..
+
+          
+          # Deploy ohrange vendor folder
+          cd ohrange-vendor
+          npm install
+          npm run build
+          cd ..
+
+          EOF

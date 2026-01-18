@@ -1,0 +1,22 @@
+.apta-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .apta-table th, .apta-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+  }
+  
+  .apta-table th {
+    background-color: #f4f4f4;
+    text-align: left;
+  }
+  
+  .pagination-controls {
+    margin-top: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  

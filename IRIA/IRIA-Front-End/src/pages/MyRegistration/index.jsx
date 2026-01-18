@@ -1,0 +1,1 @@
+export {MyRegistration} from "./MyRegistration"

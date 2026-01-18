@@ -1,0 +1,19 @@
+@import "./variables.css";
+
+  .custom-btn.ant-btn-primary {
+    background-color:var(--primary-color) !important; 
+    border-color:var(--primary-color) !important;
+    min-height:40px;
+    border-radius:6px;
+  }
+  
+  .custom-btn.ant-btn-primary:hover {
+    background-color:var(--primary-color);
+    border-color:var(--primary-color);
+  }
+  .custom-btn.ant-btn-primary:focus,
+  .custom-btn.ant-btn-primary:active {
+    outline: none !important;
+    border-color: var(--primary-color) !important;
+    box-shadow: none !important;
+  }
